@@ -8,9 +8,11 @@
 **`Software Developer`**
 
 <p>
-Olá! Me chamo Diony, atualmente cursando <b>Engenharia de Software</b>. Sou um desenvolvedor focado em unir estética e funcionalidade através de interfaces modernas e soluções robustas de backend. 
+Desenvolvedor de software, com atuação no desenvolvimento de sistemas corporativos, aplicações Full Stack e automação/otimização de processos.
 
-Atualmente, dedico meus estudos ao aprimoramento de experiências <b>Web e Mobile</b> com foco em designs modernos e alta performance, além de desenvolver aplicações empresariais utilizando o ecossistema <b>Oracle</b>.
+Trabalho com o ecossistema Oracle e PL/SQL, desenvolvimento de aplicações web, integração de sistemas e construção de soluções que conectam diferentes tecnologias às necessidades do negócio.
+
+Tenho interesse em arquitetura de software, inteligência artificial e otimização de processos, buscando constantemente desenvolver soluções eficientes, escaláveis e de impacto real.
 </p>
 
 ### 🛠️ Tech Stack & Especialidades
