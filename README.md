@@ -27,7 +27,7 @@ Tenho interesse em arquitetura de software, inteligência artificial e otimizaç
 
 ## Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iMiIgZmlsbD0iIzBBNjZDMiIvPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNNSA5aDN2MTFINXptMS41LTVhMS43IDEuNyAwIDEgMCAwIDMuNCAxLjcgMS43IDAgMCAwIDAtMy40TTEwIDloM3YxLjVjMS0yLjUgNy0zIDcgM1YyMGgtM3YtNmMwLTMtNC0zLTQgMHY2aC0zeiIvPjwvc3ZnPg%3D%3D)](LINK_LINKEDIN)
-[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram)](LINK_INSTAGRAM)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iMiIgZmlsbD0iIzBBNjZDMiIvPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNNSA5aDN2MTFINXptMS41LTVhMS43IDEuNyAwIDEgMCAwIDMuNCAxLjcgMS43IDAgMCAwIDAtMy40TTEwIDloM3YxLjVjMS0yLjUgNy0zIDcgM1YyMGgtM3YtNmMwLTMtNC0zLTQgMHY2aC0zeiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/dionyrinker/)
+[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram)](https://instagram.com/dionyrinker)
 [![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail)](mailto:dionyrinker40@gmail.com)
 
